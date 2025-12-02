@@ -21,7 +21,7 @@
     "crawler": "^2.0.2",
     "dotenv": "^17.2.3",
     "eslint": "^9.38.0",
-    "express": "^5.1.0",
+    "express": "^5.2.0",
     "g": "^2.0.1",
     "google-search-results-nodejs": "^2.1.0",
     "lighthouse": "^13.0.0",
